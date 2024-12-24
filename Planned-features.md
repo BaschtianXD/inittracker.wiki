@@ -1,3 +1,5 @@
 - [ ] Dark mode support (Light/Dark/System)
 - [ ] Announcement of players turn
 - [ ] Settings menu with customising options
+- [ ] Import & export of character data
+- [ ] Cloud save of character data 
